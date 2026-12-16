@@ -24,3 +24,6 @@ The project involves analyzing data quality, handling missing values, removing d
 
 ## Outcome
 The project produces a cleaned and preprocessed dataset, identifies important features related to loan default, and provides useful visual insights into the relationship between applicant credit scores, debt burden, and loan repayment status.
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+SUBMITTED BY :  HAMID NAZIR 
+USN : 2026LCS001
